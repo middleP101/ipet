@@ -1,0 +1,4 @@
+.profile-hero { display: flex; align-items: center; gap: 22rpx; background: #dce9ce; border-radius: 28rpx; padding: 32rpx; }
+.avatar { width: 94rpx; height: 94rpx; display: flex; align-items: center; justify-content: center; border-radius: 30rpx; background: #306b50; color: #fff3cc; font-size: 42rpx; font-weight: 800; }
+.menu .row { padding: 20rpx 0; }
+.menu .row + .row { border-top: 1rpx solid #e6e9df; }

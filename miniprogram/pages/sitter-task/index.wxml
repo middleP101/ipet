@@ -1,0 +1,16 @@
+<view class="page" wx:if="{{order}}">
+  <view class="card"><view class="row"><text class="section-title">{{order.service.name}}</text><text class="pill">{{order.status}}</text></view>
+    <view class="divider"></view>
+    <view>宠物　{{order.pet.name}}</view><view class="muted">{{order.pet.note}}</view>
+    <view class="field">时间　{{order.date}} {{order.time}}</view><view>地址　{{order.address.detail}}</view>
+  </view>
+  <view wx:if="{{order.status === '服务中'}}" class="card section">
+    <view class="section-title">服务清单</view>
+    <checkbox-group bindchange="check"><label wx:for="{{checks}}" wx:key="index" class="check"><checkbox value="{{item.index}}" checked="{{item.checked}}" color="#306b50" />{{item.name}}</label></checkbox-group>
+    <view class="field"><view class="label">服务记录</view><textarea class="input" value="{{record}}" bindinput="input" placeholder="描述本次服务情况" maxlength="300" /></view>
+  </view>
+  <view wx:if="{{order.record}}" class="card section"><view class="section-title">服务记录</view><view>{{order.record}}</view></view>
+  <view wx:if="{{order.status !== '已完成'}}" class="section"><button class="primary" bindtap="advance">{{order.status === '待派单' ? '接受演示任务' : order.status === '待服务' ? '开始服务' : '提交记录并完成'}}</button></view>
+  <view class="demo-note">仅更新本地演示订单。</view>
+</view>
+<view wx:else class="empty">未找到任务。</view>

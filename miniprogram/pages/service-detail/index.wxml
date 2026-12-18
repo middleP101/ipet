@@ -1,0 +1,16 @@
+<view class="page" wx:if="{{service}}">
+  <view class="card">
+    <view class="detail-icon" style="background: {{service.color}}"><image src="/assets/{{service.icon}}.png" mode="aspectFit" /></view>
+    <view class="section-title">{{service.name}}</view>
+    <view class="muted">约 {{service.duration}} 分钟 / 次</view>
+    <view class="detail-price price">¥{{service.amount}} <text class="muted">/ 次</text></view>
+    <view class="divider"></view>
+    <view>{{service.description}}</view>
+    <view class="section"><view class="label">服务包含</view>
+      <view class="include" wx:for="{{service.includes}}" wx:key="*this">✓　{{item}}</view>
+    </view>
+  </view>
+  <view class="section"><button class="primary" bindtap="book">预约此服务</button></view>
+  <view class="demo-note">参考价格与服务内容仅用于演示。</view>
+</view>
+<view wx:else class="empty">未找到服务，请返回首页。</view>

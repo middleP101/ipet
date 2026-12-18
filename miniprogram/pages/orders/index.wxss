@@ -1,0 +1,4 @@
+.filter-scroll { width: 100%; margin: 22rpx 0; white-space: nowrap; }
+.filters { display: inline-flex; gap: 12rpx; }
+.filter { background: #e9ecdf; color: #657560; border-radius: 999rpx; padding: 10rpx 22rpx; font-size: 24rpx; }
+.filter.selected { background: #306b50; color: white; }

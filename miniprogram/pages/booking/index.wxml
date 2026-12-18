@@ -1,0 +1,22 @@
+<view class="page" wx:if="{{service}}">
+  <view class="card">
+    <view class="section-title">{{service.name}}</view>
+    <view class="muted">约 {{service.duration}} 分钟 / 次</view>
+    <view class="divider"></view>
+    <view class="field"><view class="row"><view class="label">选择宠物</view><button class="ghost" bindtap="managePets">管理</button></view>
+      <picker wx:if="{{pets.length}}" range="{{pets}}" range-key="name" value="{{petIndex}}" bindchange="changePet"><view class="input">{{pets[petIndex].name}}　⌄</view></picker>
+      <view wx:else class="muted">请先添加宠物</view>
+    </view>
+    <view class="field"><view class="row"><view class="label">服务地址</view><button class="ghost" bindtap="manageAddresses">管理</button></view>
+      <picker wx:if="{{addresses.length}}" range="{{addresses}}" range-key="name" value="{{addressIndex}}" bindchange="changeAddress"><view class="input">{{addresses[addressIndex].name}}　⌄</view></picker>
+      <view wx:else class="muted">请先添加地址</view>
+    </view>
+    <view class="field"><view class="label">预约日期</view><picker mode="date" value="{{date}}" start="{{today}}" bindchange="changeDate"><view class="input">{{date}}　⌄</view></picker></view>
+    <view class="field"><view class="label">预约时段</view><picker range="{{slots}}" value="{{slotIndex}}" bindchange="changeSlot"><view class="input">{{slots[slotIndex]}}　⌄</view></picker></view>
+    <view class="divider"></view>
+    <view class="row"><text>模拟报价</text><text class="price">¥{{service.amount}}</text></view>
+  </view>
+  <view class="section"><button class="primary" bindtap="submit">创建演示订单</button></view>
+  <view class="demo-note">演示模式，不会产生真实支付或预约。</view>
+</view>
+<view wx:else class="empty">未找到服务。</view>

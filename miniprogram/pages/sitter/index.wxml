@@ -1,0 +1,13 @@
+<view class="page">
+  <view class="section-title">喂养师工作台</view>
+  <view class="muted">查看并演示处理本地任务</view>
+  <view class="section stack">
+    <view wx:for="{{tasks}}" wx:key="id" class="card" data-id="{{item.id}}" bindtap="open">
+      <view class="row"><text class="section-title">{{item.name}}</text><text class="pill">{{item.status}}</text></view>
+      <view class="muted">{{item.date}} {{item.time}} · {{item.pet}}</view>
+      <view class="demo-note">查看任务 ›</view>
+    </view>
+  </view>
+  <view wx:if="{{!tasks.length}}" class="empty">暂无任务</view>
+  <view class="demo-note">工作台为模拟流程。</view>
+</view>

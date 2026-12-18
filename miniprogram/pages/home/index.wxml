@@ -1,0 +1,31 @@
+<view class="page home">
+  <view class="topline">
+    <view class="brand"><text class="brand-mark">✦</text><text>ipet</text></view>
+    <view class="location"><text class="location-dot">●</text> 单城试运营</view>
+  </view>
+  <view class="hero">
+    <image class="hero-art" src="/assets/hero.png" mode="aspectFit" />
+    <view class="hero-copy">
+      <view class="hero-kicker">PET CARE AT HOME</view>
+      <view class="hero-title">安心出门<br/>毛孩子交给 ipet</view>
+      <view class="hero-sub">专业上门 · 用心陪伴</view>
+    </view>
+  </view>
+  <view class="section">
+    <view class="row section-head"><text class="section-title">上门服务</text><text class="muted">选择服务开始预约</text></view>
+    <view class="service-grid">
+      <view wx:for="{{services}}" wx:key="id" class="service-card" data-id="{{item.id}}" bindtap="openService" hover-class="card-hover">
+        <view class="service-icon" style="background: {{item.color}}"><image src="/assets/{{item.icon}}.png" mode="aspectFit" /></view>
+        <view class="service-name">{{item.name}}</view>
+        <view class="service-desc">{{item.short}}</view>
+        <view class="service-bottom"><text class="price">¥{{item.amount}}</text><text class="muted"> / 次起</text></view>
+      </view>
+    </view>
+  </view>
+  <view class="section assurance">
+    <view class="section-title">服务怎么进行</view>
+    <view class="steps"><view><text>01</text> 预约</view><view><text>02</text> 上门</view><view><text>03</text> 查看记录</view></view>
+    <button class="ghost" bindtap="openOrders">查看我的订单 →</button>
+  </view>
+  <view class="demo-note">ipet 演示版 · 服务与价格均为示例</view>
+</view>

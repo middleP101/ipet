@@ -1,0 +1,32 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/orders/index",
+    "pages/profile/index",
+    "pages/service-detail/index",
+    "pages/booking/index",
+    "pages/order-detail/index",
+    "pages/pets/index",
+    "pages/addresses/index",
+    "pages/sitter/index",
+    "pages/sitter-task/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "ipet",
+    "navigationBarBackgroundColor": "#F8F7F1",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F8F7F1"
+  },
+  "tabBar": {
+    "color": "#737D73",
+    "selectedColor": "#306B50",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/home/index", "text": "首页", "iconPath": "assets/home.png", "selectedIconPath": "assets/home-active.png" },
+      { "pagePath": "pages/orders/index", "text": "订单", "iconPath": "assets/orders.png", "selectedIconPath": "assets/orders-active.png" },
+      { "pagePath": "pages/profile/index", "text": "我的", "iconPath": "assets/profile.png", "selectedIconPath": "assets/profile-active.png" }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

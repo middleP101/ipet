@@ -1,0 +1,1 @@
+.check { display: flex; align-items: center; padding: 14rpx 0; }

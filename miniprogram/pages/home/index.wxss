@@ -1,0 +1,26 @@
+.home { padding-top: 22rpx; }
+.topline { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24rpx; }
+.brand { font-size: 48rpx; font-weight: 800; letter-spacing: -3rpx; color: #285d45; display: flex; align-items: center; gap: 10rpx; }
+.brand-mark { font-size: 34rpx; width: 48rpx; height: 48rpx; border-radius: 15rpx; background: #306b50; color: #fff3cc; text-align: center; line-height: 48rpx; }
+.location { background: #e8eee1; color: #46634d; padding: 8rpx 16rpx; border-radius: 999rpx; font-size: 23rpx; }
+.location-dot { color: #6c946a; font-size: 17rpx; }
+.hero { min-height: 326rpx; border-radius: 30rpx; background: #dce9ce; position: relative; overflow: hidden; display: flex; align-items: center; }
+.hero-art { position: absolute; right: -12rpx; bottom: 0; width: 48%; height: 94%; }
+.hero-copy { padding: 30rpx 0 30rpx 28rpx; position: relative; width: 58%; }
+.hero-kicker { font-size: 16rpx; letter-spacing: 2rpx; font-weight: 700; color: #547151; }
+.hero-title { font-size: 38rpx; line-height: 1.35; font-weight: 800; color: #254734; margin-top: 16rpx; }
+.hero-sub { font-size: 22rpx; color: #4c684d; margin-top: 12rpx; }
+.section-head { margin-bottom: 20rpx; }
+.service-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18rpx; }
+.service-card { background: #fff; border: 1rpx solid #e5e8dc; border-radius: 24rpx; padding: 22rpx; }
+.card-hover { background: #f1f5eb; }
+.service-icon { width: 88rpx; height: 88rpx; border-radius: 22rpx; display: flex; align-items: center; justify-content: center; }
+.service-icon image { width: 68rpx; height: 68rpx; }
+.service-name { font-size: 30rpx; font-weight: 700; margin-top: 14rpx; }
+.service-desc { color: #718075; font-size: 21rpx; margin-top: 3rpx; }
+.service-bottom { margin-top: 12rpx; }
+.service-bottom .price { font-size: 31rpx; }
+.assurance { background: #edf1e5; border-radius: 24rpx; padding: 24rpx; }
+.steps { display: flex; justify-content: space-between; margin-top: 20rpx; font-size: 24rpx; }
+.steps text { color: #63825e; font-weight: 700; }
+.assurance button { text-align: left; font-size: 24rpx; margin-top: 8rpx; }

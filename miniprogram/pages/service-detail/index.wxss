@@ -1,0 +1,4 @@
+.detail-icon { width: 130rpx; height: 130rpx; border-radius: 28rpx; display: flex; align-items: center; justify-content: center; margin-bottom: 22rpx; }
+.detail-icon image { width: 96rpx; height: 96rpx; }
+.detail-price { font-size: 40rpx; margin-top: 16rpx; }
+.include { padding: 10rpx 0; color: #48654e; }

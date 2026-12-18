@@ -1,0 +1,4 @@
+{
+  "desc": "ipet 演示小程序",
+  "rules": [{ "action": "disallow", "page": "*" }]
+}

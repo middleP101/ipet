@@ -1,0 +1,16 @@
+<view class="page" wx:if="{{order}}">
+  <view class="card"><view class="muted">订单状态</view><view class="section-title price">{{order.status}}</view>
+    <view class="divider"></view><view class="section-title">{{order.service.name}}</view>
+    <view class="muted">约 {{order.service.duration}} 分钟 / 次</view>
+    <view class="divider"></view>
+    <view class="row"><text>预约时间</text><text class="muted">{{order.date}} {{order.time}}</text></view>
+    <view class="row info"><text>宠物</text><text class="muted">{{order.pet.name}}</text></view>
+    <view class="row info"><text>地址</text><text class="muted">{{order.address.detail}}</text></view>
+    <view class="row info"><text>费用</text><text class="price">¥{{order.amount}}</text></view>
+    <view class="divider"></view><view class="muted">订单号　{{order.id}}</view>
+  </view>
+  <view wx:if="{{order.record}}" class="card section"><view class="section-title">服务记录</view><view>{{order.record}}</view></view>
+  <view class="section"><button class="secondary" bindtap="orders">返回订单列表</button></view>
+  <view class="demo-note">本地演示订单，无真实交易。</view>
+</view>
+<view wx:else class="empty">未找到订单。</view>
